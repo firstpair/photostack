@@ -7,7 +7,8 @@ default_edition: full
 This repository owns the hub book of the FirstPair photo tools, its manuscript
 `docs/photostack.md`, the shared "Where it fits" block `where-it-fits.md` that
 every photo book carries word for word (checked by `scripts/check-where-it-fits.py`),
-and the cover and headboard in `cover/`. FirstPair owns catalog entries, stable
+the cover and headboard in `cover/`, and the blog post in
+`docs/blog/photostack/` (firstpair.press, `BLOG_VERSION=1.2.0`). FirstPair owns catalog entries, stable
 download and reader routes, and Blob manifests. Follow the shared
 `~/src/firstpair/AGENTS.md` publication rules.
 
